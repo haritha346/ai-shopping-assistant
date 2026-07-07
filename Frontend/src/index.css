@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Global body styling */
+body {
+  margin: 0;
+  background: #09090B;
+  color: #F8FAFC;
+  font-family: "Inter", sans-serif;
+}
+
+/* Hide horizontal scroll */
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8B5CF6;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A855F7;
+}
